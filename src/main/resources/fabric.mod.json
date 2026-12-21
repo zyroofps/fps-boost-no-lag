@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "farmfps",
+  "version": "${version}",
+  "name": "FPS Boost",
+  "icon": "assets/farmfps/icon.png",
+  "description": "Client-side rendering optimizations for crowded item farms.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.farmfps.FarmFps"] },
+  "mixins": ["farmfps.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}

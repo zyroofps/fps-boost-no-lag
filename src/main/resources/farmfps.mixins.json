@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.farmfps.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["LevelExtractorMixin", "ItemEntityRendererMixin", "EntityRendererMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
